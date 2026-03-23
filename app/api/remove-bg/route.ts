@@ -1,5 +1,8 @@
 import { NextRequest, NextResponse } from 'next/server'
 
+// 声明使用 Edge Runtime（Cloudflare Pages 必需）
+export const runtime = 'edge'
+
 export async function POST(request: NextRequest) {
   try {
     const { image } = await request.json()
